@@ -56,7 +56,7 @@ return [
         'language' => 'ja',
     ],
     'theme' => [
-        'name' => 'tomos-journal',
+        'name' => 'wiki',
     ],
     'paths' => [
         'content_dir' => __DIR__ . '/content',
